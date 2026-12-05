@@ -43,6 +43,8 @@ The draft persists in `localStorage`, so a refresh does not lose the work.
 
 ![Generated brief with source panel, checklist and questions](docs/02-brief-desktop.png)
 
+![The live public build at 1440 px](docs/05-public-live.png)
+
 ## The evidence firewall
 
 This is the product's main design rule:
