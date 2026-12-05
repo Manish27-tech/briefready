@@ -193,6 +193,7 @@ The original idea was to shorten the distance between a vague request and a brie
 - Production build passes TypeScript checks and Vite bundling.
 - The parser smoke test runs against multiple request styles.
 - Browser QA covers desktop and mobile, all three samples, editing, resolving, copying, downloading and refresh persistence.
+- The public URL was checked on 5 December 2026: HTTP 200, the product title loads, the skincare sample produces 13 findings and 9 questions, and the browser console has no errors.
 - The public deployment is a static GitHub Pages build; no server or secret is required.
 - The Round 2 work does not claim a login system, team collaboration or LLM extraction, because those are Round 3 scope.
 
